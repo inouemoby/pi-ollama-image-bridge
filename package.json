@@ -1,0 +1,13 @@
+{
+  "name": "ollama-image-bridge",
+  "version": "1.0.0",
+  "description": "Multimodal bridge for pi. Uses Ollama Cloud VL models to describe images, read PDFs, and analyze videos for text-only models.",
+  "keywords": ["pi-package", "multimodal", "vision", "pdf", "video"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
