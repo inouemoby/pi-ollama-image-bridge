@@ -5,8 +5,8 @@ Multimodal bridge for [pi coding agent](https://github.com/earendil-works/pi-mon
 ## Features
 
 - **Auto image intercept**: When you paste an image with a text-only model, it automatically calls qwen3-vl to generate a high-fidelity description with element types, positions, sizes, and styling
-- **`pdf_read` tool**: LLM can read PDFs — pages are rendered via pdftoppm, then qwen3-vl extracts all text
-- **`video_describe` tool**: LLM can analyze videos — ffmpeg extracts keyframes, qwen3-vl describes scenes, people, and actions
+- **`pdf_read` tool**: Read PDFs — pages are rendered via pdftoppm, then qwen3-vl extracts all text
+- **`video_describe` tool**: Analyze videos — ffmpeg extracts keyframes, qwen3-vl describes scenes, people, and actions
 - **Zero config**: Uses the same Ollama Cloud auth token as other pi plugins
 
 ## Install
@@ -34,7 +34,7 @@ pi install git:github.com/inouemoby/pi-ollama-image-bridge
 ```
 Text-only model (e.g. deepseek-v4-pro)
          │
-    User pastes image / LLM calls pdf_read / LLM calls video_describe
+    User pastes image / call pdf_read / call video_describe
          │
     ollama-image-bridge intercepts
          │
